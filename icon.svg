@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0b1220"/>
+  <g transform="rotate(-12 256 256)">
+    <rect x="150" y="128" width="150" height="220" rx="20" fill="#facc15"/>
+  </g>
+  <g transform="rotate(10 256 256)">
+    <rect x="222" y="160" width="150" height="220" rx="20" fill="#ef4444"/>
+  </g>
+  <circle cx="256" cy="404" r="28" fill="#22c55e"/>
+</svg>
